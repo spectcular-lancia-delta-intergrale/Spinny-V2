@@ -11,8 +11,8 @@
 SUGGESTED SOLAR PANEL, 
 - if the end user would like to build the machine to be solar panel operated (recomened that a 5Ah battery is used alongside it with a battery management circuit ofc...) --> 30W, 12V solar panel - https://www.amazon.co.uk/Solar-Panel-Polycrystalline-Array-Battery/dp/B0H7Q23TRS/ref=sr_1_19_sspa?crid=18A906ZOXUXYS&dib=eyJ2IjoiMSJ9.FDMVT5psM6D7PTO9m2owP448Llk6cExhu5UdtChzmlK1jtdMHQtT0s8I3-7kRJ8pRuI3cZdVjU83DgA56BUyzERQwwu3G17P9WkwjBmgD1qcisplSc1o-VrWYX-voZqAZ6pUW0tFk-vWnIG-aGguD0FIbdcIWaCrdfj0fIBd8GSAfiCTQS1toO_IgRVewanPhj8MhTrGpFhHyX8iE-qh0OxaeUqR5UxFJi9D-JzpViJugLecO_teDyI66ASMR7C0htG7oLQBdV_tBmCH84b-WUJtRczyG4TdYDGDW7Snjw0.FYdvkpg6zICy_OO81bQKG4GGX6hX8Tds8K14uBxXqv4&dib_tag=se&keywords=12V%2C+25W+solar+panel%2C+20cm+by+20cm&qid=1796393187&sprefix=12v+25w+solar+panel+20cm+by+20cm%2Caps%2C138&sr=8-19-spons&aref=rGKWyFRg0W&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&psc=1
 
-Total expenditure (Excluding the solar panel and any required filament) is: £75.79 or $98.56 USD
-Including the solar panel and the recomended PETG filament (1KG), the cost would be £101.35 or $131.35 USD
+Total expenditure (Excluding the solar panel and any required filament) is: £75.79 or $98.56 USD (ALL PRICES EXCLUDE SHIPPING)
+Including the solar panel and the recomended PETG filament (1KG), the cost would be £101.35 or $131.35 USD (ALL PRICES EXCLUDE SHIPPING)
 
 This cost is way to high for my own liking, however this is the reality of trying to custom make a project from scratch.
 The only way I could realistically meet my own set budget of $50 would be to liase with manufacturers who could offer lower priced parts.
