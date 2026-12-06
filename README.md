@@ -9,4 +9,4 @@ Why did I start this project?
 
 Hence, I present the solution. A small, lightweight washing machine built upon the foundational principle of simplicity. Everything is designed with a purpose to ensure the lowest price point, whilst also being designed around the idea of everything being 3D printable where applicable, infinitely repairable and able to run independently from power sources. 
 
-In the repository, there are the model files for the second generation of "Spinny" machines, alongside a BOM for the components the machine was designed around. 
+In the repository, there are the model files for the second generation of "Spinny" machines, alongside a BOM for the components the machine was designed around and the code which I intend to be ran on every "Spinny" machine! 
