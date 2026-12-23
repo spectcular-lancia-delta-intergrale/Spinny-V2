@@ -13,3 +13,9 @@ In the repository, there are the model files for the second generation of "Spinn
 
 To begin, Please download the "Spinny-V2-Files.zip" file, and then extract. In here will be all of the required 3D model files in STEP format (which means you could modfiy them if needed too on any CAD software).
 From this point onwards, you should be able to follow the instruction manual/handbook to assemble the machine.
+
+
+
+3D rendering Below of Final Model (AI Rendered)
+
+<img src="https://cdn.hackclub.com/01a29d92-945c-70c2-91b9-bf2dce1cd3c3/image.png" alt="image.png"/><img width="1239" height="1269" alt="image" src="https://github.com/user-attachments/assets/fc618055-f5bb-4748-bc52-b62d5d952635" />
