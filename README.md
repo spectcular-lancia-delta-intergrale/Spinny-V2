@@ -10,3 +10,6 @@ Why did I start this project?
 Hence, I present the solution. A small, lightweight washing machine built upon the foundational principle of simplicity. Everything is designed with a purpose to ensure the lowest price point, whilst also being designed around the idea of everything being 3D printable where applicable, infinitely repairable and able to run independently from power sources. 
 
 In the repository, there are the model files for the second generation of "Spinny" machines, alongside a BOM for the components the machine was designed around and the code which I intend to be ran on every "Spinny" machine, I will also include a handbook for prospective users which includes assembly and wiring instructions for prospective users. 
+
+To begin, Please download the "Spinny-V2-Files.zip" file, and then extract. In here will be all of the required 3D model files in STEP format (which means you could modfiy them if needed too on any CAD software).
+From this point onwards, you should be able to follow the instruction manual/handbook to assemble the machine.
