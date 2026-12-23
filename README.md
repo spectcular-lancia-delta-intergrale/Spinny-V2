@@ -21,4 +21,4 @@ From this point onwards, you should be able to follow the instruction manual/han
 <img src="https://cdn.hackclub.com/01a29d92-945c-70c2-91b9-bf2dce1cd3c3/image.png" alt="image.png"/>
 
 The wiring you will have to do (Designed to be solderless, so not worry about soldered connections --> AI Generated from my instructions):
-<img src="blob:https://chatgpt.com/cbb86742-c717-467e-84c5-3bac3f3b8187" alt="Generated image 1"/><img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/11b8a677-1195-4754-8d5c-04bc5ba19a01" />
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/11b8a677-1195-4754-8d5c-04bc5ba19a01" />
