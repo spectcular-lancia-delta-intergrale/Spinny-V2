@@ -14,7 +14,7 @@ In the repository, there are the model files for the second generation of "Spinn
 To begin, Please download the "Spinny-V2-Files.zip" file, and then extract. In here will be all of the required 3D model files in STEP format (which means you could modfiy them if needed too on any CAD software).
 From this point onwards, you should be able to follow the instruction manual/handbook to assemble the machine.
 
-
+If you would like to edit the files yourself, there is also this line (https://cad.onshape.com/documents/c94bc9dc81d9f087244dd5a8/w/271fe626039bfe2347b73759/e/facdf7a35a487e8e2b37e117?renderMode=0&uiState=6b2b895eeb59425fd4b0df70) which you can follow, which will take you to the onshape document which this project was designed within.
 
 3D rendering Below of Final Model (AI Rendered)
 
