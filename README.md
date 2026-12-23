@@ -20,5 +20,6 @@ If you would like to edit the files yourself, there is also this line (https://c
 
 <img src="https://cdn.hackclub.com/01a29d92-945c-70c2-91b9-bf2dce1cd3c3/image.png" alt="image.png"/>
 
-The wiring you will have to do (Designed to be solderless, so not worry about soldered connections --> AI Generated from my instructions):
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/11b8a677-1195-4754-8d5c-04bc5ba19a01" />
+The wiring you will have to do (Designed to be solderless, so not worry about soldered connections
+<img width="1512" height="1031" alt="image" src="https://github.com/user-attachments/assets/d3338da1-6969-480e-9968-f835c57f5d67" />
+
