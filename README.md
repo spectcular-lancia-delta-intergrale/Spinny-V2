@@ -16,9 +16,10 @@ From this point onwards, you should be able to follow the instruction manual/han
 
 If you would like to edit the files yourself, there is also this line (https://cad.onshape.com/documents/c94bc9dc81d9f087244dd5a8/w/271fe626039bfe2347b73759/e/facdf7a35a487e8e2b37e117?renderMode=0&uiState=6b2b895eeb59425fd4b0df70) which you can follow, which will take you to the onshape document which this project was designed within.
 
-3D rendering Below of Final Model (AI Rendered)
+3D rendering Below of Final Model (Rendered on Onshape)
 
-<img src="https://cdn.hackclub.com/01a29d92-945c-70c2-91b9-bf2dce1cd3c3/image.png" alt="image.png"/>
+<img width="828" height="857" alt="image" src="https://github.com/user-attachments/assets/f85dfdad-95fa-4cff-820c-c08450930293" />
+
 
 The wiring you will have to do (Designed to be solderless, so not worry about soldered connections
 <img width="1512" height="1031" alt="image" src="https://github.com/user-attachments/assets/d3338da1-6969-480e-9968-f835c57f5d67" />
